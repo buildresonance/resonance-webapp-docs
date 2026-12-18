@@ -1,8 +1,9 @@
-import { createGraphiQLFetcher } from "@graphiql/toolkit";
-import { GraphiQL } from "graphiql";
-import BrowserOnly from "@docusaurus/BrowserOnly";
 import React, { ReactElement } from "react";
+
+import BrowserOnly from "@docusaurus/BrowserOnly";
+import { createGraphiQLFetcher } from "@graphiql/toolkit";
 import Layout from "@theme/Layout";
+import { GraphiQL } from "graphiql";
 
 import "graphiql/style.css";
 
@@ -75,6 +76,7 @@ const StorefrontApiDemo = (): ReactElement => {
                             url: "https://storefrontapi.buildresonance.com/graphql",
                             headers: {
                                 "x-resonance-storefront-token":
+                                    // eslint-disable-next-line sonarjs/no-hardcoded-secrets -- public demo storefront key
                                     "eyJzbHVnIjoicHVibGljLWtleSIsInN0b3JlZnJvbnRJZCI6InN0Zm50LTJMbVo5QUxvSGUxV09tSk45amhjOFhFQTg3eCJ9",
                             },
                         });
